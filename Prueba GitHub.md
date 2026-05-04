@@ -1,0 +1,1 @@
+Este es un archivo creado localmente en mi carpeta de pruebas y ahora lo estoy enviando a GitHub como parte de una automatización completa. ¡El flujo entre Filesystem y GitHub funciona!
